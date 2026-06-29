@@ -1,0 +1,6 @@
+{
+  "name": "Full-Stack Blog Platform",
+  "description": "A comprehensive blog platform with deep comment threads, category tracking, full user auth, state persistence, and beautiful admin statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
